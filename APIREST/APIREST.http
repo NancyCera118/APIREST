@@ -1,0 +1,6 @@
+@APIREST_HostAddress = http://localhost:5126
+
+GET {{APIREST_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
